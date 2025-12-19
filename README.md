@@ -460,9 +460,9 @@ Contributions are welcome! Please follow these steps:
 
 ## 👨‍💻 Author
 
-**Sahil Garg**
-- GitHub: [@SahilGarg15](https://github.com/SahilGarg15)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/sahilgarg15/)
+**Devanshu Singla**
+- GitHub: [@devanshuofficial](https://github.com/devanshuofficial)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/devanshu-singla05/)
 
 ## 🙏 Acknowledgments
 
